@@ -1,6 +1,6 @@
 import Header from "./Header"
 import Footer from "./Footer"
-import CardList from "./CardList"
+import CourseList from "./CourseList"
 
 function App(){
   return (
@@ -8,7 +8,7 @@ function App(){
 
       <Header/>
 
-      <CardList/>
+      <CourseList/>
 
       <Footer/>
 
