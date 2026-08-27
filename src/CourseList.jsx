@@ -12,6 +12,7 @@ function CourseList() {
             des={course.description}
             image={course.image_url}
             price={course.price}
+            soldOut={course.soldOut}
           />
           ))
       }
